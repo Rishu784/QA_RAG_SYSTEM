@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+pypdf
+langchain
+faiss-cpu
+sentence-transformers
+openai
+google-generativeai
+transformers
+torch
+tqdm
+numpy
+streamlit

@@ -1,0 +1,4 @@
+CHUNK_SIZE = 1200
+CHUNK_OVERLAP = 250
+EMBEDDING_MODEL = "all-mpnet-base-v2"
+TOP_K = 7
